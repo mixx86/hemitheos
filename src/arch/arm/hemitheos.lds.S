@@ -52,11 +52,6 @@ SECTIONS
     }
 
     . = ALIGN(16);
-    __hypervisor_end = .;
-
-    . = ALIGN(16);
-    . += 0x10000;
-    stack_top = .; 
     _end = .;
 }
 
