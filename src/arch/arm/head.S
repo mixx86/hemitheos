@@ -1,3 +1,14 @@
+/* SPDX-License-Identifier: GPL-2.0-only */
+/*
+ * Derived from xen/arch/arm/arm64/head.S of the Xen Project.
+ *
+ * Ian Campbell <ian.campbell@citrix.com>
+ * Copyright (c) 2012 Citrix Systems.
+ *
+ * Based on ARMv7-A head.S by
+ * Tim Deegan <tim@xen.org>
+ */
+
 #include <linkage.h>
 #include <asm/config.h>
 #include <asm/page.h>

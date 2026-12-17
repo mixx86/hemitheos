@@ -1,3 +1,8 @@
+/* SPDX-License-Identifier: GPL-2.0-only */
+/*
+ * Derived from xen/arch/arm/arm64/mmu/head.S of the Xen Project.
+ */
+
 #include <linkage.h>
 #include <asm/page.h>
 #include <asm/config.h>

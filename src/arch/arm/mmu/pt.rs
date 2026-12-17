@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-2.0-only
+//
+// Rust port of xen/arch/arm/mmu/pt.c of the Xen Project.
+
 use crate::arch::arm::defs::mmu::{DIRECTMAP_PHYS_START, DIRECTMAP_VIRT_START, FIXMAP_ADDR};
 use crate::arch::arm::defs::page::*;
 use crate::common::page_alloc::alloc_page;

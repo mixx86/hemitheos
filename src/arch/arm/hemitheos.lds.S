@@ -1,3 +1,11 @@
+/* SPDX-License-Identifier: GPL-2.0-only */
+/*
+ * Derived from xen/arch/arm/xen.lds.S of the Xen Project.
+ *
+ * Excerpts written by Martin Mares <mj@atrey.karlin.mff.cuni.cz>
+ * Modified for i386/x86-64 Xen by Keir Fraser
+ */
+
 ENTRY(start)
 
 #include <asm/config.h>
