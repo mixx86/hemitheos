@@ -3,6 +3,7 @@
 pub mod arch;
 pub mod boot;
 pub mod common;
+pub mod defs;
 pub mod drivers;
 
 pub use common::console;
