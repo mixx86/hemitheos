@@ -9,7 +9,7 @@ use hemitheos::arch::early_setup;
 
 #[unsafe(no_mangle)]
 #[used]
-pub static mut cpu0_boot_stack: [u64; KB(128) as usize] = [0; KB(128) as usize];
+pub static mut cpu0_boot_stack: [u8; KB(128) as usize] = [0; KB(128) as usize];
 
 #[unsafe(no_mangle)]
 pub extern "C" fn main(boot_arg: usize) -> ! {
