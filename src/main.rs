@@ -7,9 +7,13 @@ use hemitheos::defs::macros::KB;
 use hemitheos::{console, log_error, log_info, platform};
 use hemitheos::arch::early_setup;
 
+/* AArch64 requires sp to be 16-byte aligned */
+#[repr(C, align(16))]
+pub struct BootStack([u8; KB(128) as usize]);
+
 #[unsafe(no_mangle)]
 #[used]
-pub static mut cpu0_boot_stack: [u8; KB(128) as usize] = [0; KB(128) as usize];
+pub static mut cpu0_boot_stack: BootStack = BootStack([0; KB(128) as usize]);
 
 #[unsafe(no_mangle)]
 pub extern "C" fn main(boot_arg: usize) -> ! {
