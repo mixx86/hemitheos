@@ -67,11 +67,13 @@ impl Drop for TableGuard {
     }
 }
 
+#[allow(dead_code)] /* not used yet */
 fn set_fixmap(map: usize, mfn: Mfn, flags: Flags) {
     let res = map_pages(FIXMAP_ADDR(map), mfn, 1, flags);
     assert!(res.is_ok(), "set_fixmap({}) failed: {:?}", map, res);
 }
 
+#[allow(dead_code)] /* not used yet */
 fn clear_fixmap(map: usize) {
     let res = destroy_mappings(FIXMAP_ADDR(map), FIXMAP_ADDR(map) + PAGE_SIZE);
     assert!(res.is_ok(), "clear_fixmap({}) failed: {:?}", map, res);
@@ -117,6 +119,7 @@ pub(crate) fn flush_tlb_range_va_local(va: VAddr, size: u64) {
     }
 }
 
+#[allow(non_upper_case_globals)] /* MT_DEVICE_nGnRnE and friends in the match below */
 pub fn mfn_to_entry(mfn: Mfn, attr: u32) -> Pte {
     /* AP[1] (PTE_UP) is RES1 at EL2 */
     let mut e = Pte {

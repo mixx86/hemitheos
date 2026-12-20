@@ -41,8 +41,8 @@ fn setup_mm(info: &PlatformInfo, boot_info_paddr: MAddr)
         }
     }
 
-    let image_start = image_paddr(unsafe { &raw const _start } as VAddr);
-    let image_end = image_paddr(unsafe { &raw const _end } as VAddr - 1) + 1;
+    let image_start = image_paddr((&raw const _start) as VAddr);
+    let image_end = image_paddr((&raw const _end) as VAddr - 1) + 1;
 
     let mut reserved: MemRegions<{ MAX_RESERVED + 2 }> = MemRegions::new();
     for r in info.reserved.as_slice() {

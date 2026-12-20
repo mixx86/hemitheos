@@ -1,4 +1,3 @@
-use crate::arch::arch_ioremap;
 
 const UARTCR: u64 = 0x30;
 const UARTIBRD: u64 = 0x24;

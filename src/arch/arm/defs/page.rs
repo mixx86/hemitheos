@@ -1,6 +1,11 @@
+/*
+ * Names follow Xen and the ARM ARM (PT_LEVEL_SHIFT, MT_DEVICE_nGnRnE, ...),
+ * kept on purpose.
+ */
+#![allow(non_snake_case, non_upper_case_globals)]
+
 use crate::defs::macros::{BIT};
 use core::ops::{BitOr, BitOrAssign};
-use crate::defs::mm::VAddr;
 
 /* Page table geometry */
 pub const PAGE_SHIFT: u64 = 12;

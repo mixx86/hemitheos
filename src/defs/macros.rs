@@ -1,3 +1,6 @@
+/* Xen/Linux-style helper names (BIT, KB, MB, GB), kept on purpose */
+#![allow(non_snake_case)]
+
 pub const fn KB(n: u64) -> u64 {
     n << 10
 }

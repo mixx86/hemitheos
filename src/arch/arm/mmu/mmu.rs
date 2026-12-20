@@ -2,7 +2,6 @@ use crate::arch::defs::*;
 use crate::common::vmap::vmap;
 use crate::defs::errno::Errno;
 use crate::defs::mm::{MAddr, VAddr, get_afn};
-use core::arch::asm;
 
 pub fn map_device(_addr: u64) {}
 

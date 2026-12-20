@@ -1,3 +1,6 @@
+/* Xen-style FIXMAP_ADDR, kept on purpose */
+#![allow(non_snake_case)]
+
 use crate::arch::arm::defs::config::*;
 use crate::defs::macros::{GB, KB};
 

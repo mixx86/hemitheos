@@ -1,6 +1,6 @@
 use crate::arch::defs::PAGE_SIZE;
 use crate::defs::errno::Errno;
-use crate::defs::mm::{MAX_MEM_REGIONS, MemRegion, MAddr, Mfn, get_afn};
+use crate::defs::mm::{MAX_MEM_REGIONS, MemRegion, Mfn, get_afn};
 use core::sync::atomic::{AtomicUsize, AtomicU64, Ordering};
 
 struct Region {
