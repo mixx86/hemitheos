@@ -258,8 +258,10 @@ FUNC_LOCAL(cpu_init)
 END(cpu_init)
 
 FUNC_LOCAL(init_stack)
-    adrp    x0, stack_top
-    add     x0, x0, :lo12:stack_top
+    adrp    x0, cpu0_boot_stack
+    add     x0, x0, :lo12:cpu0_boot_stack
+    add     x0, x0, #0x20000
+    // bic     x0, x0, #15
     mov     sp, x0
 END(init_stack)
 
