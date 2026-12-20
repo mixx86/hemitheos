@@ -2,7 +2,7 @@
 name = "hemitheos"
 version = "0.1.0"
 edition = "2024"
-license = "MIT"
+license = "GPL-2.0-only"
 
 [package.metadata]
 supported-targets = [
